@@ -1,0 +1,2 @@
+tesseract-ocr
+portaudio19-dev
